@@ -1,0 +1,20 @@
+{
+  "storeName": "Ecommerce Base",
+  "storeSegment": "Base reutilizável de e-commerce em JavaScript puro.",
+  "logo": "assets/img/logo.svg",
+  "banner": "",
+  "primaryColor": "#1d4ed8",
+  "secondaryColor": "#dbeafe",
+  "buttonColor": "#2563eb",
+  "cartLabel": "Carrinho",
+  "checkoutLabel": "Finalizar compra",
+  "orderLabel": "Pedido",
+  "enableDelivery": true,
+  "enablePickup": true,
+  "filterFields": [
+    {
+      "key": "categoria",
+      "label": "Categoria"
+    }
+  ]
+}
