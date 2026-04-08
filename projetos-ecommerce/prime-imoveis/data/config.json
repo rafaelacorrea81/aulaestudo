@@ -1,0 +1,50 @@
+{
+  "storeName": "Prime Imóveis",
+  "storeSegment": "Imobiliária digital com imóveis residenciais e comerciais.",
+  "logo": "assets/img/logo.svg",
+  "banner": "",
+  "primaryColor": "#0f172a",
+  "secondaryColor": "#e2e8f0",
+  "buttonColor": "#334155",
+  "cartLabel": "Meus Interesses",
+  "checkoutLabel": "Solicitar Visita",
+  "orderLabel": "Solicitação",
+  "enableDelivery": true,
+  "enablePickup": true,
+  "filterFields": [
+    {
+      "key": "tipo",
+      "label": "Tipo de imóvel"
+    },
+    {
+      "key": "bairro",
+      "label": "Bairro"
+    },
+    {
+      "key": "quartos",
+      "label": "Quartos"
+    },
+    {
+      "key": "valor",
+      "label": "Faixa de preço",
+      "type": "priceRange",
+      "ranges": [
+        {
+          "label": "Até R$ 500 mil",
+          "min": 0,
+          "max": 500000
+        },
+        {
+          "label": "R$ 500 mil a R$ 800 mil",
+          "min": 500001,
+          "max": 800000
+        },
+        {
+          "label": "Acima de R$ 800 mil",
+          "min": 800001,
+          "max": 9999999
+        }
+      ]
+    }
+  ]
+}

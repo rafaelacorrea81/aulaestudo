@@ -1,0 +1,46 @@
+{
+  "storeName": "BrindeCerto",
+  "storeSegment": "Brindes corporativos para eventos e campanhas promocionais.",
+  "logo": "assets/img/logo.svg",
+  "banner": "",
+  "primaryColor": "#1e3a8a",
+  "secondaryColor": "#dbeafe",
+  "buttonColor": "#1d4ed8",
+  "cartLabel": "Carrinho Corporativo",
+  "checkoutLabel": "Enviar solicitação",
+  "orderLabel": "Solicitação",
+  "enableDelivery": true,
+  "enablePickup": true,
+  "filterFields": [
+    {
+      "key": "categoria",
+      "label": "Categoria"
+    },
+    {
+      "key": "personalizavel",
+      "label": "Personalizável"
+    },
+    {
+      "key": "preco",
+      "label": "Faixa de preço",
+      "type": "priceRange",
+      "ranges": [
+        {
+          "label": "Até R$ 20",
+          "min": 0,
+          "max": 20
+        },
+        {
+          "label": "R$ 20 a R$ 30",
+          "min": 20.01,
+          "max": 30
+        },
+        {
+          "label": "Acima de R$ 30",
+          "min": 30.01,
+          "max": 9999
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "storeName": "Passo Calmo",
+  "storeSegment": "Calçados confortáveis com foco em conforto sensorial.",
+  "logo": "assets/img/logo.svg",
+  "banner": "",
+  "primaryColor": "#0f766e",
+  "secondaryColor": "#ccfbf1",
+  "buttonColor": "#0d9488",
+  "cartLabel": "Minha Seleção",
+  "checkoutLabel": "Finalizar pedido",
+  "orderLabel": "Pedido",
+  "enableDelivery": true,
+  "enablePickup": true,
+  "filterFields": [
+    {
+      "key": "tamanho",
+      "label": "Tamanho"
+    },
+    {
+      "key": "cor",
+      "label": "Cor"
+    },
+    {
+      "key": "material",
+      "label": "Material"
+    },
+    {
+      "key": "tipoFechamento",
+      "label": "Fechamento"
+    },
+    {
+      "key": "nivelConfortoSensorial",
+      "label": "Conforto sensorial"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "storeName": "Delícias de Pudim",
+  "storeSegment": "Pudins artesanais com receitas autorais e entrega local.",
+  "logo": "assets/img/logo.svg",
+  "banner": "",
+  "primaryColor": "#9a3412",
+  "secondaryColor": "#ffedd5",
+  "buttonColor": "#b45309",
+  "cartLabel": "Sacola de Pudins",
+  "checkoutLabel": "Finalizar encomenda",
+  "orderLabel": "Encomenda",
+  "enableDelivery": true,
+  "enablePickup": true,
+  "filterFields": [
+    {
+      "key": "sabor",
+      "label": "Sabor"
+    },
+    {
+      "key": "tamanho",
+      "label": "Tamanho"
+    }
+  ]
+}
